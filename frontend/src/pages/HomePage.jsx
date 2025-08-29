@@ -167,7 +167,7 @@ const HomePage = () => {
           width: '100%',
           height: 'auto',
           display: 'flex',
-          alignItems: 'flex-start',
+          alignItems: 'center',
           justifyContent: 'center',
           textAlign: 'center',
           overflow: 'visible',
