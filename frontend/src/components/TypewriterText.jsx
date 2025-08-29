@@ -60,7 +60,7 @@ const TypewriterText = ({
   return (
     <div className={className} style={{ 
       direction: 'rtl', 
-      textAlign: 'right',
+      textAlign: textAlign,
       width: '100%',
       position: 'relative'
     }}>
