@@ -152,7 +152,7 @@ code {
 /* Force mobile-only font size for hero title badge without horizontal stretch */
 @media (max-width: 640px) {
   .hero-title-badge {
-    font-size: 2rem !important;
+    font-size: 1.6rem !important;
     line-height: 1.06 !important;
     white-space: normal !important;
   }
