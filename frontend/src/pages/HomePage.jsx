@@ -172,7 +172,7 @@ const HomePage = () => {
           textAlign: 'center',
           overflow: 'hidden',
           padding: '6px 12px',
-          fontSize: (typeof window !== 'undefined' && window.innerWidth <= 640) ? '2.5rem' : undefined,
+          fontSize: (typeof window !== 'undefined' && window.innerWidth <= 640) ? '2rem' : undefined,
           lineHeight: (typeof window !== 'undefined' && window.innerWidth <= 640) ? '1.06' : undefined
         }}>
      <div style={{ 
