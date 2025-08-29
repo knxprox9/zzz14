@@ -200,7 +200,7 @@ const Header = () => {
  <img src="/images/logo-ostora.png" alt="شعار الأسطورة أونلاين" className="w-9 h-9 object-contain drop-shadow-[0_1px_2px_rgba(0,0,0,0.15)]" />
  </div>
  <div className="-ml-1">
- <h1 className="text-[1.6rem] sm:text-2xl font-extrabold font-alarabiya bg-clip-text text-transparent bg-gradient-to-r from-[#0A2540] via-[#1D4ED8] to-[#60A5FA]">الأسطورة أونلاين</h1>
+ <h1 className="text-[1.6rem] sm:text-2xl font-extrabold font-alarabiya bg-clip-text text-transparent bg-gradient-to-r from-[#06213C] via-[#1E40AF] to-[#3B82F6]">الأسطورة أونلاين</h1>
  <p className="text-[12px] text-gray-500 font-semibold">لخدمات الدفع الألكتروني</p>
  </div>
  </Link>
