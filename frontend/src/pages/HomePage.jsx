@@ -178,9 +178,13 @@ const HomePage = () => {
        width: '100%',
        maxWidth: '100%'
      }}>
-       <div style={{whiteSpace:'normal'}}>
-         المنصة الرائدة في حلول الدفع الألكتروني في اليمن
-       </div>
+       <TypewriterText 
+         text="المنصة الرائدة في حلول الدفع الألكتروني في اليمن"
+         speed={50}
+         delay={800}
+         showCursor={true}
+         multiline={true}
+       />
      </div>
    </div>
  {/* مساحة بيضاء فارغة للجوال فقط - تم تقليلها بسبب العنوان الأكبر */}
