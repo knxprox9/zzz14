@@ -170,6 +170,29 @@ code {
 }
 
 
+/* Glowing orb animation circling the badge */
+.hero-title-badge {
+  position: relative;
+}
+.hero-title-badge .glow-orb {
+  position: absolute;
+  width: 8px; height: 8px;
+  background: radial-gradient(circle, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.2) 70%, rgba(255,255,255,0) 100%),
+              radial-gradient(circle, rgba(253, 216, 53, 0.85) 0%, rgba(253, 216, 53, 0.1) 70%, rgba(253, 216, 53, 0) 100%);
+  border-radius: 9999px;
+  box-shadow: 0 0 12px rgba(253, 216, 53, 0.85), 0 0 24px rgba(253, 216, 53, 0.45);
+  pointer-events: none;
+  animation: orbit 3.2s linear infinite;
+  transform-origin: center;
+}
+@keyframes orbit {
+  0%   { transform: translate(-50%, -50%) rotate(0deg)   translateX(80%) translateY(-110%); }
+  25%  { transform: translate(-50%, -50%) rotate(90deg)  translateX(80%) translateY(-110%); }
+  50%  { transform: translate(-50%, -50%) rotate(180deg) translateX(80%) translateY(-110%); }
+  75%  { transform: translate(-50%, -50%) rotate(270deg) translateX(80%) translateY(-110%); }
+  100% { transform: translate(-50%, -50%) rotate(360deg) translateX(80%) translateY(-110%); }
+}
+
 /* ---- TrustMetrics animations ---- */
 @keyframes tm-pulse-soft {
   0%, 100% { transform: scale(1); }
