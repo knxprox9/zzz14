@@ -162,7 +162,7 @@ const HomePage = () => {
  {/* Text Content - Right Side */}
  <div className="col-span-1 origin-right sm:scale-[0.42]">
  <div className="text-center">
-   <div className="inline-block w-full sm:w-auto bg-yellow-100 text-yellow-800 px-6 py-3 rounded-full text-[2rem] sm:text-[2rem] font-black tracking-tight leading-tight mb-6 inline-badge hero-title-badge font-ghayaty transform-none"
+   <div className="inline-block w-full sm:w-auto bg-yellow-100 text-yellow-800 px-6 py-3 rounded-full text-[2rem] sm:text-[2rem] font-black tracking-tight leading-tight mb-2 inline-badge hero-title-badge font-ghayaty transform-none"
         style={{
           width: '100%',
           height: 'auto',
