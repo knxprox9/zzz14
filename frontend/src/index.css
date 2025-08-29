@@ -156,6 +156,17 @@ code {
     line-height: 1.06 !important;
     white-space: normal !important;
   }
+  /* Reduce gap by pulling the paragraph up while keeping the title fixed */
+  .hero-subtitle {
+    margin-top: -10px !important;
+  }
+}
+
+/* Fine-tune for small tablets */
+@media (min-width: 481px) and (max-width: 640px) {
+  .hero-subtitle {
+    margin-top: -8px !important;
+  }
 }
 
 
