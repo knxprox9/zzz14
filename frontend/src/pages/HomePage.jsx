@@ -184,6 +184,7 @@ const HomePage = () => {
          delay={800}
          showCursor={true}
          multiline={true}
+         textAlign="center"
        />
      </div>
    </div>
