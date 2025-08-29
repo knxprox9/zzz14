@@ -178,9 +178,9 @@ code {
   position: absolute;
   width: 8px; height: 8px;
   background: radial-gradient(circle, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.2) 70%, rgba(255,255,255,0) 100%),
-              radial-gradient(circle, rgba(253, 216, 53, 0.85) 0%, rgba(253, 216, 53, 0.1) 70%, rgba(253, 216, 53, 0) 100%);
+              radial-gradient(circle, rgba(10, 37, 64, 0.8) 0%, rgba(10, 37, 64, 0.1) 70%, rgba(10, 37, 64, 0) 100%);
   border-radius: 9999px;
-  box-shadow: 0 0 12px rgba(253, 216, 53, 0.85), 0 0 24px rgba(253, 216, 53, 0.45);
+  box-shadow: 0 0 10px rgba(10, 37, 64, 0.35), 0 0 20px rgba(10, 37, 64, 0.25);
   pointer-events: none;
   animation: orbit 3.2s linear infinite;
   transform-origin: center;
