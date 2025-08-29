@@ -189,7 +189,7 @@ const HomePage = () => {
    </div>
  {/* مساحة بيضاء فارغة للجوال فقط - تم تقليلها بسبب العنوان الأكبر */}
  <div className="block sm:hidden h-12"></div>
- <p className="hero-subtitle text-[clamp(3.2rem,9.6vw,3.8rem)] text-gray-700 mb-0 sm:mb-8 leading-[clamp(4.1rem,10.9vw,4.9rem)] font-semibold transform origin-center scale-y-[1.2] sm:scale-y-[1.02]">
+ <p className="hero-subtitle text-[clamp(3.2rem,9.6vw,3.8rem)] text-gray-700 mb-0 sm:mb-8 leading-[clamp(4.1rem,10.9vw,4.9rem)] font-semibold">
  نمنحك تجربة دفع وشحن آمنة وسلسة، مصممة لتلبية معاملاتك المالية اليومية بأعلى درجات الكفاءة والموثوقية، بواجهة عصرية وسهلة الاستخدام تجعل التعامل الرقمي أسرع وأكثر متعة. كما نوفر دعماً متكاملاً للعملات الرقمية والبطاقات الإلكترونية المسبقة الدفع، لنضع بين يديك تجربة مبتكرة وموثوقة ترتقي بأسلوبك المالي الرقمي، وتمنحك مستوى جديداً من الراحة والثقة في كل عملية تقوم بها.
  </p>
  {/* زر ابدأ مشروعك الآن فقط في الجوال - تم نقله للأسفل */}
