@@ -170,7 +170,7 @@ const HomePage = () => {
           alignItems: 'flex-start',
           justifyContent: 'center',
           textAlign: 'center',
-          overflow: 'hidden',
+          overflow: 'visible',
           padding: '6px 12px',
           
         }}>
