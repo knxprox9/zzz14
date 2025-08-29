@@ -180,7 +180,7 @@ const HomePage = () => {
      }}>
        <TypewriterText 
          text="المنصة الرائدة في حلول الدفع الألكتروني في اليمن"
-         speed={50}
+         speed={80}
          delay={800}
          showCursor={true}
          multiline={true}
